@@ -1,16 +1,14 @@
-## Hi there 👋
+# 👋 Olá, eu sou o João Lucas!
 
-<!--
-**JoaoLucas-dev/JoaoLucas-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 Estudante de **Engenharia de Software**  
+💡 Interessado em **Análise de Dados**, **Qualidade de Software (QA)** e **Desenvolvimento Back-end**  
+📚 Atualmente aprendendo **Python**, **SQL**, **Power BI** e **Testes Automatizados**  
+💻 Apaixonado por tecnologia e por transformar ideias em projetos reais  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧠 Tecnologias que estudo
+<img src="https://skillicons.dev/icons?i=python,java,mysql,git,github,data analisty" />
+
+
+✨ _"Aprender é transformar curiosidade em habilidade."_ ✨
