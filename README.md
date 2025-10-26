@@ -8,7 +8,7 @@
 ---
 
 ### 🧠 Tecnologias que estudo
-<img src="https://skillicons.dev/icons?i=python,java,mysql,git,github,data analisty" />
+<img src="https://skillicons.dev/icons?i=python,java,mysql,git,github" />
 
 
 ✨ _"Aprender é transformar curiosidade em habilidade."_ ✨
